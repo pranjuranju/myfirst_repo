@@ -1,1 +1,2 @@
 git is a version control system
+git bash is a terminal which is used to interact with git
